@@ -1,6 +1,6 @@
 import { escapeXml } from './escapeXML.js';
 
-const EXCLUDED_REPOS: string[] = ["kCore-framework/docs", "Mathu-lmn/kCore", "MrKaysDev/kMulticharacter"]; // repos to exclude in the lsoutput. Stuff like irrelevant repos, forks that aren't marked as forks, etc.
+const EXCLUDED_REPOS: string[] = ["kCore-framework/docs", "Mathu-lmn/kCore", "MrKaysDev/kMulticharacter", "auradevelopment5m/kCore"]; // repos to exclude in the lsoutput. Stuff like irrelevant repos, forks that aren't marked as forks, etc.
 
 // this is some fucked up math that I really don't wont to deal with, had copilot write it tbh
 export function generateLsOutput(repos: string[], forBrowser: boolean) {
